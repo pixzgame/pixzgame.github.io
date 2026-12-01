@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Become a PixZ Tester</title>
+<link rel="icon" type="image/png" sizes="512x512" href="../favicon.png">
+<meta name="description" content="Help PixZ reach Google Play: join the closed test in 3 steps.">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: radial-gradient(circle at 50% 20%, #3a2463, #140b24 70%); color: #f4eefc; }
+  main { margin: 0 auto; text-align: center; padding: 24px 20px 40px; max-width: 520px; }
+  .lang { display: flex; justify-content: flex-end; }
+  .lang select { background: #2a1a47; color: #f4eefc; border: 1px solid #6a4ea3; border-radius: 10px;
+                 padding: 8px 12px; font: 600 14px system-ui, sans-serif; cursor: pointer; }
+  .logo { width: min(260px, 64vw); height: auto; margin: 40px 0 44px; transform: rotate(20deg);
+          filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45)); }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  .lead { color: #cfc3e6; line-height: 1.5; margin: 0 0 24px; }
+  ol { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; text-align: start; }
+  li { background: #2a1a47; border: 1px solid #4b3577; border-radius: 16px; padding: 16px; }
+  .step { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+  .num { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+         background: #ff8c1a; color: #1c0f00; font-weight: 800; }
+  .step b { font-size: 17px; }
+  .hint { color: #b6a8d2; font-size: 14px; margin: -4px 0 12px; padding-inline-start: 46px; }
+  a.btn { display: block; text-align: center; padding: 13px 18px; border-radius: 12px; text-decoration: none;
+          background: #3a2463; color: #f4eefc; font-weight: 700; border: 1px solid #6a4ea3; }
+  a.btn:hover, a.btn:focus-visible { background: #4a2f7c; outline: none; }
+  a.btn.primary { background: #ff8c1a; border-color: #ff8c1a; color: #1c0f00; }
+  a.btn.primary:hover, a.btn.primary:focus-visible { background: #ffa040; }
+  .note { margin: 22px 0 0; padding: 16px; border-radius: 16px; background: rgba(80, 200, 120, 0.12);
+          border: 1px solid rgba(80, 200, 120, 0.45); color: #c9f5d6; line-height: 1.5; }
+  .thanks { color: #cfc3e6; margin: 22px 0 0; line-height: 1.5; }
+  footer { margin-top: 28px; font-size: 13px; color: #8f82a8; }
+  footer a { color: #cfc3e6; }
+</style>
+</head>
+<body>
+<main>
+  <div class="lang"><select id="lang" aria-label="Language"></select></div>
+  <img class="logo" src="../logo.png" alt="PixZ" width="400" height="199">
+  <h1 data-i18n="title">Become a PixZ tester</h1>
+  <p class="lead" data-i18n="lead">PixZ is a pixel-art zombie survival game for Android. Help it reach Google Play in 3 quick steps.</p>
+  <ol>
+    <li>
+      <div class="step"><span class="num">1</span><b data-i18n="s1">Join the tester group</b></div>
+      <p class="hint" data-i18n="s1h">Use the Gmail account on your Android phone.</p>
+      <a class="btn" href="https://groups.google.com/g/pixz-testers" target="_blank" rel="noopener" data-i18n="s1b">Join the group</a>
+    </li>
+    <li>
+      <div class="step"><span class="num">2</span><b data-i18n="s2">Become a tester</b></div>
+      <p class="hint" data-i18n="s2h">Open the link and tap “Become a tester”.</p>
+      <a class="btn" href="https://play.google.com/apps/testing/com.pixz.game" target="_blank" rel="noopener" data-i18n="s2b">Become a tester</a>
+    </li>
+    <li>
+      <div class="step"><span class="num">3</span><b data-i18n="s3">Install PixZ</b></div>
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.pixz.game" target="_blank" rel="noopener" data-i18n="s3b">Get it on Google Play</a>
+    </li>
+  </ol>
+  <p class="note" data-i18n="note">✅ You don't have to play! Just keep it installed for 14 days. If you want to play, even better 😄</p>
+  <p class="thanks" data-i18n="thanks">Thank you for helping! ❤️</p>
+  <footer><a href="../">pixzgame.github.io</a></footer>
+</main>
+<script>
+// English is the default. Anyone can pick another language; the choice is remembered.
+const T = {
+  en: { name: "English", title: "Become a PixZ tester", lead: "PixZ is a pixel-art zombie survival game for Android. Help it reach Google Play in 3 quick steps.", s1: "Join the tester group", s1h: "Use the Gmail account on your Android phone.", s1b: "Join the group", s2: "Become a tester", s2h: "Open the link and tap “Become a tester”.", s2b: "Become a tester", s3: "Install PixZ", s3b: "Get it on Google Play", note: "✅ You don't have to play! Just keep it installed for 14 days. If you want to play, even better 😄", thanks: "Thank you for helping! ❤️" },
+  el: { name: "Ελληνικά", title: "Γίνε tester στο PixZ", lead: "Το PixZ είναι ένα pixel-art παιχνίδι επιβίωσης με ζόμπι για Android. Βοήθησέ το να βγει στο Google Play σε 3 γρήγορα βήματα.", s1: "Μπες στο group των testers", s1h: "Με το Gmail που έχεις στο κινητό σου.", s1b: "Μπες στο group", s2: "Γίνε δοκιμαστής", s2h: "Άνοιξε το link και πάτα «Γίνε δοκιμαστής».", s2b: "Γίνε δοκιμαστής", s3: "Κατέβασε το PixZ", s3b: "Κατέβασέ το από το Google Play", note: "✅ Δεν είναι υποχρεωτικό να παίξεις! Απλώς κράτα το εγκατεστημένο για 14 μέρες. Αν θες να παίξεις, ακόμα καλύτερα 😄", thanks: "Ευχαριστώ για τη βοήθεια! ❤️" },
+  es: { name: "Español", title: "Hazte tester de PixZ", lead: "PixZ es un juego de supervivencia zombi en pixel art para Android. Ayúdalo a llegar a Google Play en 3 pasos rápidos.", s1: "Únete al grupo de testers", s1h: "Usa la cuenta de Gmail de tu móvil Android.", s1b: "Unirse al grupo", s2: "Hazte tester", s2h: "Abre el enlace y pulsa «Convertirse en tester».", s2b: "Hazte tester", s3: "Instala PixZ", s3b: "Descárgalo en Google Play", note: "✅ ¡No tienes que jugar! Solo mantenlo instalado durante 14 días. Si quieres jugar, ¡mucho mejor! 😄", thanks: "¡Gracias por tu ayuda! ❤️" },
+  pt: { name: "Português", title: "Seja um tester do PixZ", lead: "PixZ é um jogo de sobrevivência zumbi em pixel art para Android. Ajude-o a chegar ao Google Play em 3 passos rápidos.", s1: "Entre no grupo de testers", s1h: "Use a conta Gmail do seu celular Android.", s1b: "Entrar no grupo", s2: "Torne-se tester", s2h: "Abra o link e toque em “Tornar-se testador”.", s2b: "Torne-se tester", s3: "Instale o PixZ", s3b: "Baixe no Google Play", note: "✅ Você não precisa jogar! Basta mantê-lo instalado por 14 dias. Se quiser jogar, melhor ainda 😄", thanks: "Obrigado pela ajuda! ❤️" },
+  fr: { name: "Français", title: "Deviens testeur de PixZ", lead: "PixZ est un jeu de survie zombie en pixel art pour Android. Aide-le à arriver sur Google Play en 3 étapes rapides.", s1: "Rejoins le groupe de testeurs", s1h: "Utilise le compte Gmail de ton téléphone Android.", s1b: "Rejoindre le groupe", s2: "Deviens testeur", s2h: "Ouvre le lien et appuie sur « Devenir testeur ».", s2b: "Devenir testeur", s3: "Installe PixZ", s3b: "Télécharger sur Google Play", note: "✅ Tu n'es pas obligé de jouer ! Garde-le simplement installé pendant 14 jours. Si tu veux jouer, c'est encore mieux 😄", thanks: "Merci pour ton aide ! ❤️" },
+  de: { name: "Deutsch", title: "Werde PixZ-Tester", lead: "PixZ ist ein Pixel-Art-Zombie-Survival-Spiel für Android. Hilf ihm in 3 schnellen Schritten auf Google Play.", s1: "Tritt der Tester-Gruppe bei", s1h: "Nutze das Gmail-Konto auf deinem Android-Handy.", s1b: "Gruppe beitreten", s2: "Werde Tester", s2h: "Öffne den Link und tippe auf „Tester werden“.", s2b: "Tester werden", s3: "Installiere PixZ", s3b: "Bei Google Play herunterladen", note: "✅ Du musst nicht spielen! Lass es einfach 14 Tage installiert. Wenn du spielen willst, umso besser 😄", thanks: "Danke für deine Hilfe! ❤️" },
+  it: { name: "Italiano", title: "Diventa tester di PixZ", lead: "PixZ è un gioco di sopravvivenza zombie in pixel art per Android. Aiutalo ad arrivare su Google Play in 3 semplici passi.", s1: "Entra nel gruppo dei tester", s1h: "Usa l'account Gmail del tuo telefono Android.", s1b: "Entra nel gruppo", s2: "Diventa tester", s2h: "Apri il link e tocca “Diventa un tester”.", s2b: "Diventa tester", s3: "Installa PixZ", s3b: "Scarica da Google Play", note: "✅ Non devi per forza giocare! Tienilo installato per 14 giorni. Se vuoi giocare, ancora meglio 😄", thanks: "Grazie per l'aiuto! ❤️" },
+  nl: { name: "Nederlands", title: "Word PixZ-tester", lead: "PixZ is een pixel-art zombie-survivalgame voor Android. Help het in 3 snelle stappen naar Google Play.", s1: "Word lid van de testersgroep", s1h: "Gebruik het Gmail-account op je Android-telefoon.", s1b: "Lid worden", s2: "Word tester", s2h: "Open de link en tik op ‘Tester worden’.", s2b: "Tester worden", s3: "Installeer PixZ", s3b: "Downloaden op Google Play", note: "✅ Je hoeft niet te spelen! Houd het gewoon 14 dagen geïnstalleerd. Wil je spelen, nog beter 😄", thanks: "Bedankt voor je hulp! ❤️" },
+  pl: { name: "Polski", title: "Zostań testerem PixZ", lead: "PixZ to pikselowa gra o przetrwaniu wśród zombie na Androida. Pomóż jej trafić do Google Play w 3 szybkich krokach.", s1: "Dołącz do grupy testerów", s1h: "Użyj konta Gmail z telefonu z Androidem.", s1b: "Dołącz do grupy", s2: "Zostań testerem", s2h: "Otwórz link i dotknij „Zostań testerem”.", s2b: "Zostań testerem", s3: "Zainstaluj PixZ", s3b: "Pobierz z Google Play", note: "✅ Nie musisz grać! Po prostu trzymaj grę zainstalowaną przez 14 dni. Jeśli chcesz zagrać, tym lepiej 😄", thanks: "Dziękuję za pomoc! ❤️" },
+  ru: { name: "Русский", title: "Стань тестером PixZ", lead: "PixZ — пиксельная игра о выживании среди зомби для Android. Помоги ей попасть в Google Play за 3 быстрых шага.", s1: "Вступи в группу тестеров", s1h: "Используй аккаунт Gmail со своего Android-телефона.", s1b: "Вступить в группу", s2: "Стань тестером", s2h: "Открой ссылку и нажми «Стать тестировщиком».", s2b: "Стать тестером", s3: "Установи PixZ", s3b: "Скачать в Google Play", note: "✅ Играть не обязательно! Просто не удаляй игру 14 дней. А если захочешь поиграть — ещё лучше 😄", thanks: "Спасибо за помощь! ❤️" },
+  tr: { name: "Türkçe", title: "PixZ test kullanıcısı ol", lead: "PixZ, Android için piksel sanatlı bir zombi hayatta kalma oyunu. 3 hızlı adımda Google Play'e çıkmasına yardım et.", s1: "Test grubuna katıl", s1h: "Android telefonundaki Gmail hesabını kullan.", s1b: "Gruba katıl", s2: "Test kullanıcısı ol", s2h: "Bağlantıyı aç ve “Test kullanıcısı ol”a dokun.", s2b: "Test kullanıcısı ol", s3: "PixZ'i yükle", s3b: "Google Play'den indir", note: "✅ Oynamak zorunda değilsin! Sadece 14 gün yüklü tut. Oynamak istersen daha da iyi 😄", thanks: "Yardımın için teşekkürler! ❤️" },
+  ar: { name: "العربية", dir: "rtl", title: "كن مختبِرًا للعبة PixZ", lead: "PixZ لعبة بقاء ضد الزومبي بأسلوب البكسل لأجهزة Android. ساعدها في الوصول إلى Google Play في 3 خطوات سريعة.", s1: "انضم إلى مجموعة المختبِرين", s1h: "استخدم حساب Gmail الموجود على هاتف Android.", s1b: "انضم إلى المجموعة", s2: "كن مختبِرًا", s2h: "افتح الرابط واضغط على «أن تصبح مختبِرًا».", s2b: "كن مختبِرًا", s3: "ثبّت PixZ", s3b: "حمّلها من Google Play", note: "✅ لست مضطرًا للعب! فقط أبقِ اللعبة مثبّتة لمدة 14 يومًا. وإن أردت اللعب فهذا أفضل 😄", thanks: "شكرًا لمساعدتك! ❤️" },
+  hi: { name: "हिन्दी", title: "PixZ टेस्टर बनें", lead: "PixZ Android के लिए एक पिक्सेल-आर्ट ज़ॉम्बी सर्वाइवल गेम है। 3 आसान चरणों में इसे Google Play तक पहुँचाने में मदद करें।", s1: "टेस्टर ग्रुप में शामिल हों", s1h: "अपने Android फ़ोन वाले Gmail खाते का उपयोग करें।", s1b: "ग्रुप में शामिल हों", s2: "टेस्टर बनें", s2h: "लिंक खोलें और “टेस्टर बनें” पर टैप करें।", s2b: "टेस्टर बनें", s3: "PixZ इंस्टॉल करें", s3b: "Google Play से डाउनलोड करें", note: "✅ खेलना ज़रूरी नहीं है! बस इसे 14 दिनों तक इंस्टॉल रखें। अगर खेलना चाहें तो और भी अच्छा 😄", thanks: "मदद के लिए धन्यवाद! ❤️" },
+  id: { name: "Bahasa Indonesia", title: "Jadi tester PixZ", lead: "PixZ adalah game bertahan hidup zombie bergaya pixel art untuk Android. Bantu game ini masuk Google Play dalam 3 langkah cepat.", s1: "Gabung ke grup tester", s1h: "Gunakan akun Gmail di ponsel Android kamu.", s1b: "Gabung ke grup", s2: "Jadi tester", s2h: "Buka tautannya lalu ketuk “Jadi penguji”.", s2b: "Jadi tester", s3: "Pasang PixZ", s3b: "Unduh di Google Play", note: "✅ Kamu tidak harus bermain! Cukup biarkan terpasang selama 14 hari. Kalau mau main, lebih bagus lagi 😄", thanks: "Terima kasih atas bantuannya! ❤️" },
+  ja: { name: "日本語", title: "PixZのテスターになろう", lead: "PixZはAndroid向けのピクセルアート・ゾンビサバイバルゲームです。3つの簡単なステップでGoogle Playでの公開を手伝ってください。", s1: "テスターグループに参加", s1h: "Androidスマホで使っているGmailアカウントで参加してください。", s1b: "グループに参加", s2: "テスターになる", s2h: "リンクを開いて「テスターになる」をタップしてください。", s2b: "テスターになる", s3: "PixZをインストール", s3b: "Google Playで入手", note: "✅ プレイしなくても大丈夫！14日間インストールしたままにしておくだけでOKです。遊んでくれたらもっとうれしいです 😄", thanks: "ご協力ありがとうございます！❤️" },
+  ko: { name: "한국어", title: "PixZ 테스터가 되어 주세요", lead: "PixZ는 Android용 픽셀 아트 좀비 생존 게임입니다. 3단계만으로 Google Play 출시를 도와주세요.", s1: "테스터 그룹 가입", s1h: "Android 휴대폰에서 사용하는 Gmail 계정으로 가입하세요.", s1b: "그룹 가입", s2: "테스터 되기", s2h: "링크를 열고 ‘테스터 되기’를 누르세요.", s2b: "테스터 되기", s3: "PixZ 설치", s3b: "Google Play에서 다운로드", note: "✅ 꼭 플레이하지 않아도 돼요! 14일 동안 설치만 유지해 주세요. 플레이해 주시면 더 좋아요 😄", thanks: "도와주셔서 감사합니다! ❤️" },
+  zh: { name: "简体中文", title: "成为 PixZ 测试员", lead: "PixZ 是一款像素风格的 Android 僵尸生存游戏。只需 3 个简单步骤，帮助它登上 Google Play。", s1: "加入测试员群组", s1h: "请使用你 Android 手机上的 Gmail 账号。", s1b: "加入群组", s2: "成为测试员", s2h: "打开链接并点按“成为测试员”。", s2b: "成为测试员", s3: "安装 PixZ", s3b: "在 Google Play 下载", note: "✅ 不一定要玩！只需保持安装 14 天即可。如果你想玩，那就更好了 😄", thanks: "感谢你的帮助！❤️" }
+};
+const select = document.getElementById("lang");
+for (const [code, t] of Object.entries(T)) select.add(new Option(t.name, code));
+function apply(code) {
+  const t = T[code] || T.en;
+  document.documentElement.lang = code;
+  document.documentElement.dir = t.dir || "ltr";
+  document.title = t.title;
+  document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t[el.dataset.i18n]; });
+  select.value = code;
+}
+select.addEventListener("change", () => {
+  try { localStorage.setItem("pixz-lang", select.value); } catch (e) {}
+  apply(select.value);
+});
+let saved = "en";
+try { saved = localStorage.getItem("pixz-lang") || "en"; } catch (e) {}
+apply(T[saved] ? saved : "en");
+</script>
+</body>
+</html>

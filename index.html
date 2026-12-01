@@ -23,6 +23,13 @@
   a:hover, a:focus-visible { background: #3a2463; outline: none; }
   a.primary { background: #ff8c1a; border-color: #ff8c1a; color: #1c0f00; }
   a.primary:hover, a.primary:focus-visible { background: #ffa040; }
+  /* Top priority right now: blinks with a soft glow to draw the eye. */
+  a.tester { font-size: 20px; padding: 18px 20px; animation: blink 1.2s ease-in-out infinite; }
+  @keyframes blink {
+    0%, 100% { opacity: 1; transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 140, 26, 0.0); }
+    50% { opacity: 0.55; transform: scale(1.04); box-shadow: 0 0 26px 6px rgba(255, 140, 26, 0.65); }
+  }
+  @media (prefers-reduced-motion: reduce) { a.tester { animation: none; } }
   footer { margin-top: 32px; font-size: 13px; color: #8f82a8; }
 </style>
 </head>
@@ -31,7 +38,7 @@
   <h1><img class="logo" src="logo.png" alt="PixZ" width="400" height="199"></h1>
   <p>A pixel zombie survival game for Android. Choose your hero, clear the rooms and survive every wave.</p>
   <nav>
-    <a class="primary" href="https://play.google.com/store/apps/details?id=com.pixz.game">Get it on Google Play</a>
+    <a class="primary tester" href="test/">🧟 Become a Tester</a>
     <a href="https://sites.google.com/view/pixz-privacy">Privacy Policy</a>
   </nav>
   <footer>© PixZ</footer>
